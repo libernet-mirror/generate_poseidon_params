@@ -135,6 +135,24 @@ fn write_constants_v1_bn254_t5_x5() -> Result<()> {
     Ok(())
 }
 
+fn write_constants_v1_bn254_t3_x7() -> Result<()> {
+    write_constants_u256::<54, 3>(&*v1::bn254::RC3_7, "out/v1/bn254/arc_t3_x7.bin")?;
+    write_constants_u256::<3, 3>(&*v1::bn254::MDS3_7, "out/v1/bn254/mds_t3_x7.bin")?;
+    Ok(())
+}
+
+fn write_constants_v1_bn254_t4_x7() -> Result<()> {
+    write_constants_u256::<54, 4>(&*v1::bn254::RC4_7, "out/v1/bn254/arc_t4_x7.bin")?;
+    write_constants_u256::<4, 4>(&*v1::bn254::MDS4_7, "out/v1/bn254/mds_t4_x7.bin")?;
+    Ok(())
+}
+
+fn write_constants_v1_bn254_t5_x7() -> Result<()> {
+    write_constants_u256::<54, 5>(&*v1::bn254::RC5_7, "out/v1/bn254/arc_t5_x7.bin")?;
+    write_constants_u256::<5, 5>(&*v1::bn254::MDS5_7, "out/v1/bn254/mds_t5_x7.bin")?;
+    Ok(())
+}
+
 fn write_constants_v1_goldilocks_t12() -> Result<()> {
     write_constants_u64::<30, 12>(&*v1::goldilocks::RC12, "out/v1/goldilocks/arc_t12.bin")?;
     write_constants_u64::<12, 12>(&*v1::goldilocks::MDS12, "out/v1/goldilocks/mds_t12.bin")?;
@@ -258,6 +276,9 @@ fn main() -> Result<()> {
     write_constants_v1_bn254_t3_x5()?;
     write_constants_v1_bn254_t4_x5()?;
     write_constants_v1_bn254_t5_x5()?;
+    write_constants_v1_bn254_t3_x7()?;
+    write_constants_v1_bn254_t4_x7()?;
+    write_constants_v1_bn254_t5_x7()?;
     write_constants_v1_goldilocks_t12()?;
     write_constants_v1_goldilocks_t16()?;
     write_constants_v1_goldilocks_t20()?;
